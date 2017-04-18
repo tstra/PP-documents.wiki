@@ -1,1 +1,1 @@
-Test igen
+[Tester](https://github.com/tstra/PP-documents/wiki/Create-a-new-project-or-subproject-from-template-or-another-project)
