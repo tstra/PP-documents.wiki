@@ -13,7 +13,7 @@ The below are the main areas for EG Project Industries, each area have its own p
 
 [Project execution](https://github.com/tstra/Project-execution.git)
 
-[[Delivery and Installation]]
+[Delivery and Installation](https://github.com/tstra/Delivery-and-Installation.git)
 
 [[After sales service]]
 
