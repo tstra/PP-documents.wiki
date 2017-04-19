@@ -1,8 +1,8 @@
-# Welcome to the PP-documents wiki
+# Welcome to the Project Industries Wiki for D365O
 
 ![Project Industries](https://github.com/tstra/PP-documents/blob/master/PP.jpg)
 
-[[Sales and Quotation]]
+## [[Sales and Quotation]]
 
 [[Project start-up]]
 
@@ -19,6 +19,6 @@
 [[Project Management]]
 
 [[Manage finance controlling and reporting]]
-[[Create a new project or subproject from template or another project]]
+
 
 
