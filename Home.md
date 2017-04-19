@@ -17,6 +17,6 @@ The below are the main areas for EG Project Industries, each area have its own p
 
 [After sales service](https://github.com/tstra/After-sales-service.git)
 
-[[Project Management]]
+[Project Management](https://github.com/tstra/Project-Management.git)
 
 [[Manage finance controlling and reporting]]
