@@ -7,7 +7,7 @@ The below are the main areas for EG Project Industries, each area have its own p
 
 [Project start-up](https://github.com/tstra/Project-start-up.git)
 
-[[Engineering, Procurement and Inbound logistic]]
+[Engineering, Procurement and Inbound logistic](https://github.com/tstra/Engineering-Procurement-and-Inbound-logistic.git)
 
 [[Manufacturing and subcontracting]]
 
