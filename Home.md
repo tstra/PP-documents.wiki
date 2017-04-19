@@ -11,7 +11,7 @@ The below are the main areas for EG Project Industries, each area have its own p
 
 [Manufacturing and subcontracting](https://github.com/tstra/Manufacturing-and-subcontracting.git)
 
-[[Project execution]]
+[Project execution](https://github.com/tstra/Project-execution.git)
 
 [[Delivery and Installation]]
 
