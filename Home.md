@@ -5,7 +5,7 @@ The below are the main areas for EG Project Industries, each area have its own p
 
 [Sales and Quotation](https://github.com/tstra/Sales-and-Quotation/wiki)
 
-[[Project start-up]]
+[Project start-up](https://github.com/tstra/Project-start-up.git)
 
 [[Engineering, Procurement and Inbound logistic]]
 
