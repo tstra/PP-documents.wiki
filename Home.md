@@ -19,4 +19,4 @@ The below are the main areas for EG Project Industries, each area have its own p
 
 [Project Management](https://github.com/tstra/Project-Management.git)
 
-[[Manage finance controlling and reporting]]
+[Manage finance controlling and reporting](https://github.com/tstra/Manage-finance-controlling-and-reporting.git)
