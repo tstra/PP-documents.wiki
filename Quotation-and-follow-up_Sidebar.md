@@ -1,1 +1,0 @@
-Editing Quotation and follow up_Sidebar
