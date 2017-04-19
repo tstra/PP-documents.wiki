@@ -1,1 +1,0 @@
-EG Project Industries for D365O Release 1
